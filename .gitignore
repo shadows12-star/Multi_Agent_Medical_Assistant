@@ -1,0 +1,103 @@
+# ==========================================
+# MEDORA AI - GITIGNORE
+# ==========================================
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+*.env
+!.env.example
+kaggle.json
+secrets.toml
+.streamlit/secrets.toml
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python packaging and build files
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Medical datasets
+data/*
+!data/.gitkeep
+
+# SQLite databases
+databases/*
+!databases/.gitkeep
+
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# KaggleHub cache
+.cache/
+.kaggle/
+.kagglehub/
+
+# Streamlit secrets and cache
+.streamlit/cache/
+.streamlit/credentials.toml
+
+# Logs and execution traces
+logs/
+*.log
+traces/
+*.trace
+
+# Generated reports and exports
+reports/
+exports/
+outputs/
+dataset_report.txt
+
+# Testing and code quality
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak
+*.temp
+temp/
+tmp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local conversation history
+chat_history/
+conversation_history/
