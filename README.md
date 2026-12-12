@@ -108,25 +108,47 @@ external service is reachable.
 
 ------------------------------------------------------------------------
 
-## Application screenshots
 
-Screenshots should show the **actual application running locally**, not
-design mockups.
+## Application Screenshots
 
-The following captures are recommended for the repository:
+### 1. Medora AI — Research Assistant
 
-| Suggested file                                   | What to capture                                            |
-|:-------------------------------------------------|:-----------------------------------------------------------|
-| `docs/screenshots/01-research-assistant.png`     | Medora AI landing page and suggested questions             |
-| `docs/screenshots/02-chat-and-tool-activity.png` | A completed question with the tool activity panel expanded |
-| `docs/screenshots/03-dataset-explorer.png`       | Dataset Explorer showing records and schema                |
-| `docs/screenshots/04-system-overview.png`        | System Overview and database availability                  |
+The main dashboard featuring the AI research assistant, navigation sidebar, and suggested medical research questions.
 
-No screenshots are embedded in this initial README because verified
-captures from a running local application were not supplied when this
-file was prepared. Add genuine screenshots to `docs/screenshots/` and
-link them here when available. This keeps the README free of broken
-image links and avoids presenting mockups as real application captures.
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/3f305d3b-4437-47d0-968d-cb1899ed64e0"
+    alt="Medora AI landing page and suggested questions"
+    width="900"
+  />
+</p>
+
+### 2. AI Chat — Response and Tool Activity
+
+A conversation with Medora AI showing the generated response and the expanded tool activity panel, demonstrating how the agent interacts with its specialized tools.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/2a320e79-5e9c-429a-83c5-20e7c9a1c8e2"
+    alt="Medora AI chatbot response with tool activity"
+    width="900"
+  />
+</p>
+
+### 3. Dataset Explorer — Medical Data Analysis
+
+The Dataset Explorer interface displaying medical dataset records and database schema information.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/c2c7f351-81c3-41c5-ac00-3f6e023a358a"
+    alt="Medora AI Dataset Explorer showing records and schema"
+    width="900"
+  />
+</p>
+
+
+
 
 ------------------------------------------------------------------------
 
